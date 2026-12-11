@@ -1,0 +1,8 @@
+{
+  "name": "GrandRounds",
+  "description": "Clinical patient management workspace and PDF textbook RAG assistant for physicians managing complex and rare diseases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
